@@ -1,10 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="48" height="48">
-  
   <rect width="256" height="256" rx="60" fill="#4A2E1B" />
-  
-  <rect x="6" y="6" width="244" height="244" rx="54" fill="none" stroke="#6B442A" stroke-width="6" />
-  
-  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="&#39;JetBrains Mono&#39;, &#39;Fira Code&#39;, monospace" font-weight="800" font-size="88">
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="&#39;JetBrains Mono&#39;, &#39;Fira Code&#39;, monospace" font-weight="800" font-size="90">
     <tspan fill="#E5A967">#</tspan><tspan fill="#F7EFE5">Jai</tspan>
   </text>
 </svg>
