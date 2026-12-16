@@ -1,4 +1,7 @@
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Haskell](https://img.shields.io/badge/Haskell-5e5086?style=for-the-badge&logo=haskell&logoColor=white)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=rust,c,linux" height="48" />
+  <img src="./assets/jai.svg" alt="#Jai" height="48" />
+</p>
 
 ![](https://github-readme-stats.shion.dev/api?username=Zebraine&theme=solarized-light&hide_border=true&include_all_commits=false&count_private=false)<br/>
 
